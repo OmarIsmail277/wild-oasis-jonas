@@ -1,3 +1,5 @@
+import Spinner from "@/app/_components/Spinner";
+
 export default function Loading() {
-  return <h1>Loading data...</h1>;
+  return <Spinner />;
 }
